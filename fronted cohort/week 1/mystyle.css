@@ -1,0 +1,42 @@
+         body{
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #131212;
+        }
+
+        h1, h2{
+            text-align: center;
+            color: #0077cc;
+        } 
+
+        #first-list{
+            background-color: pink;
+        }
+
+        .image-container {
+            display: flex;
+            gap: 20px; 
+       }
+
+       .image-container img {
+        width: 200px; 
+        height: 200px;
+        object-fit: cover;
+       }
+
+
+        ul {
+            list-style-type: disc;
+            padding-left: 40px;
+       }
+       a {
+            color: #0077cc;
+            text-decoration: none;
+       }
+        a:hover {
+            text-decoration: underline;
+      }
+    
